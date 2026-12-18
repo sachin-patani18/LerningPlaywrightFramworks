@@ -14,3 +14,9 @@ Install [Node.js](https://nodejs.org/) and run:
 ```bash
 node local.js
 ```
+
+The command prints:
+
+```text
+testing
+```
